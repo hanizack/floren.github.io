@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Selamat Hari Jadi, Floren!</title>
+  <style>
+    body{margin:0;font-family:sans-serif;background:#0f1724;color:white;text-align:center}
+    .card{max-width:600px;margin:50px auto;background:white;color:#222;
+          border-radius:16px;padding:30px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+    h1{margin:0 0 10px}
+    .name{font-size:1.8rem;font-weight:700;color:#ff5ca1}
+    .btn{padding:10px 18px;border-radius:10px;margin:6px;display:inline-block;
+         text-decoration:none;color:white;background:linear-gradient(90deg,#3b82f6,#06b6d4)}
+    #audioCtrl{margin-top:14px}
+  </style>
+</head>
+<body>
+  <!-- muzik latar -->
+  <audio id="bgm" autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_8804c55c27.mp3?filename=happy-birthday-155461.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="card">
+    <h1>Selamat Hari Jadi!</h1>
+    <div class="name">Floren 🎉</div>
+    <p>Semoga hari kamu penuh dengan tawa, doa & kejutan manis.</p>
+    <a href="https://wa.me/?text=Selamat%20hari%20jadi%20Floren!%20🎂%20Semoga%20dimurahkan%20rezeki%20dan%20bahagia%20selalu." class="btn">📱 Hantar Ucapan WhatsApp</a>
+    <div id="audioCtrl">
+      <button onclick="toggleAudio()" class="btn">🔊 Mute / Unmute</button>
+    </div>
+  </div>
+
+  <script>
+    const audio = document.getElementById("bgm");
+    function toggleAudio(){
+      audio.muted = !audio.muted;
+    }
+  </script>
+</body>
+</html>
